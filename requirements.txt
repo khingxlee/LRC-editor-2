@@ -1,0 +1,4 @@
+flask>=3.0
+faster-whisper>=1.0.3
+huggingface_hub>=0.23
+pywebview>=5.0; sys_platform == "win32"
